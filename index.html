@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Анімація: Marquee та CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Порівняння методів анімації</h1>
+
+    <section class="demo-section">
+        <h2>1. Тег &lt;marquee&gt; (Застарілий метод)</h2>
+        <div class="marquee-container">
+            <marquee behavior="alternate" direction="right" scrollamount="10">
+                 Я рухаюся за допомогою тегу marquee!
+            </marquee>
+        </div>
+        <p class="note">Цей метод простий, але не рекомендується для сучасних сайтів.</p>
+    </section>
+
+    <section class="demo-section">
+        <h2>2. CSS Animation (Сучасний метод)</h2>
+        <div class="canvas">
+            <div class="animated-box">CSS</div>
+        </div>
+        <p class="note">Ця анімація плавна, контрольована та працює на основі @keyframes.</p>
+    </section>
+
+</body>
+</html>
